@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lei Care Home is a small care home in Leicester with 30 bedrooms, offering residential, dementia and respite care.">
+<title>Home - Lei Care Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="wrapper">
+
+  <div id="header"></div>
+  <div id="nav"></div>
+
+  <main id="content">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Care for older people, near the people and places they know</h1>
+        <p class="lede">Lei Care Home is a small home with 30 bedrooms. We help older people with the things they find hard these days, like washing, dressing, meals and tablets, and we try to keep everything else as normal as possible.</p>
+        <div class="actions">
+          <a href="contact.html" class="button">Arrange a visit</a>
+          <a href="tel:01160000000" class="button secondary">Call 0116 000 0000</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="images/lounge.jpg" alt="The main lounge at Lei Care Home">
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>What we do</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Residential care</h3>
+          <p>A permanent home with help day and night.</p>
+        </div>
+        <div class="card">
+          <h3>Dementia care</h3>
+          <p>Patient, calm support from staff who know each person.</p>
+        </div>
+        <div class="card">
+          <h3>Respite stays</h3>
+          <p>A short stay while family carers take a break.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="band-inner">
+        <div class="band-text">
+          <h2>Thinking of visiting?</h2>
+          <p>Choosing a care home is never easy, so please take your time. Come and have a look round, meet the team and ask anything you like. There's no pressure.</p>
+          <p>You can ring us on 0116 000 0000, or leave your details in the form and we'll call you back.</p>
+        </div>
+        <div class="panel">
+          <h2>Ask us to call you back</h2>
+          <form id="contactForm" onsubmit="return checkForm()">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="text" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+        </div>
+        <div class="field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </div>
+        <div class="field check">
+          <input type="checkbox" id="agree">
+          <label for="agree">I'm happy for Lei Care Home to use these details to get back to me.</label>
+        </div>
+        <div class="field">
+          <input type="submit" class="button" value="Send message">
+        </div>
+        <p id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+</div>
+
+<script src="js/layout.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
